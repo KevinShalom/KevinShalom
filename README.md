@@ -1,14 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:f05033&height=230&section=header&text=Kevin%20Shalom&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Fullstack%20Developer&descSize=16&descColor=f05033&descAlignY=55&fontFamily=Montserrat" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:f05033&height=230&section=header&text=Kevin%20Shalom&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20ERP&descSize=16&descColor=f05033&descAlignY=55&fontFamily=Montserrat" width="100%"/>
 
-<p align="center">
-  <b>Building robust & distributed software solutions | Modern web architectures & system automation</b>
+<a href="https://github.com/KevinShalom">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=F05033&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Laravel+%7C+NestJS+%7C+React;ERP+Administration+(NetSuite);Turning+business+processes+into+software" alt="Typing SVG" />
+</a>
+
+<p>
+  <b>Informatics Engineer from Guadalajara, Mexico 🇲🇽 · Open to new opportunities</b>
 </p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-usuario)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:tu-email@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=about.me&logoColor=white)](https://tu-portfolio.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU-USUARIO-LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kevinshalomherrera@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=KevinShalom&style=for-the-badge&color=f05033&label=PROFILE+VIEWS)
 
 </div>
 
@@ -16,11 +20,13 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Fullstack Developer** specialized in building scalable, distributed systems — from core business logic and microservices to interactive, high-performance user experiences.
+I'm a **Full-Stack Developer** and Informatics Engineer (CUCEI, 2026) who enjoys mapping business processes, documenting them and turning them into working software.
 
-- 🔭 **Currently focusing on:** Scalable REST APIs, microservices architecture, database optimization, and corporate system automation.
-- ⚙️ **Core Strengths:** Distributed systems, hardware-accelerated web graphics, and secure JWT authentication.
-- 💬 **Ask me about:** NestJS, React, PixiJS, Laravel, Docker, and AWS.
+- 💼 **Recently:** Built and maintained modules for an enterprise CRM as a freelancer — KPI dashboards, a task-tracking system, Google Meet integration and biometric (fingerprint) verification.
+- 🏢 **ERP background:** Administration, configuration and scripting of **NetSuite (Oracle)**, plus technical support for non-technical users.
+- 🌱 **Currently building:** **MiniERP**, an inventory and sales system with Laravel + Livewire.
+- 💬 **Ask me about:** Laravel, NestJS, React, REST APIs, Docker and ERP workflows.
+- 🌎 **Languages:** Spanish (native) · English (B2)
 
 ---
 
@@ -28,43 +34,89 @@ I'm a **Fullstack Developer** specialized in building scalable, distributed syst
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/-Python-1a1a1a?logo=python) ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=csharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-1a1a1a?logo=javascript) ![TypeScript](https://img.shields.io/badge/-TypeScript-1a1a1a?logo=typescript) ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white) |
-| **Backend** | ![NestJS](https://img.shields.io/badge/-NestJS-e0234e?logo=nestjs&logoColor=white) ![Express.js](https://img.shields.io/badge/-Express.js-1a1a1a?logo=express) ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white) ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white) ![Prisma](https://img.shields.io/badge/-Prisma-1a1a1a?logo=prisma) |
-| **Frontend** | ![React](https://img.shields.io/badge/-React-1a1a1a?logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/-HTML5-1a1a1a?logo=html5) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white) ![PixiJS](https://img.shields.io/badge/-PixiJS%20(WebGL)-e91e63?logo=pixijs&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-1a1a1a?logo=tailwind-css) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-1a1a1a?logo=mysql) ![Oracle](https://img.shields.io/badge/-Oracle%20DB-F80000?logo=oracle&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white) |
-| **APIs & Security** | ![Postman](https://img.shields.io/badge/-Postman-1a1a1a?logo=postman) ![JWT](https://img.shields.io/badge/-JWT-black?logo=jsonwebtokens) ![REST API](https://img.shields.io/badge/-REST%20API-005571?logo=fastapi&logoColor=white) |
-| **Tools & DevOps** | ![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-1a1a1a?logo=docker) ![Git](https://img.shields.io/badge/-Git-1a1a1a?logo=git) ![GitHub](https://img.shields.io/badge/-GitHub-1a1a1a?logo=github) ![Web Scraping](https://img.shields.io/badge/-Web%20Scraping%20(Python)-3776AB?logo=python&logoColor=white) ![Debian](https://img.shields.io/badge/-Debian-A81D33?logo=debian&logoColor=white) ![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?logo=ubuntu&logoColor=white) ![Networking](https://img.shields.io/badge/-Networking-000000?logo=cisco&logoColor=white) |
+| **Languages** | ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-1a1a1a?logo=javascript) ![TypeScript](https://img.shields.io/badge/-TypeScript-1a1a1a?logo=typescript) ![Python](https://img.shields.io/badge/-Python-1a1a1a?logo=python) ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white) |
+| **Backend** | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/-Livewire-4E56A6?logo=livewire&logoColor=white) ![NestJS](https://img.shields.io/badge/-NestJS-e0234e?logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/-Express.js-1a1a1a?logo=express) ![Prisma](https://img.shields.io/badge/-Prisma-1a1a1a?logo=prisma) |
+| **Frontend** | ![React](https://img.shields.io/badge/-React-1a1a1a?logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/-Tailwind-1a1a1a?logo=tailwind-css) ![HTML5](https://img.shields.io/badge/-HTML5-1a1a1a?logo=html5) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white) ![PixiJS](https://img.shields.io/badge/-PixiJS%20(WebGL)-e91e63?logo=pixijs&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-1a1a1a?logo=mysql) ![Oracle](https://img.shields.io/badge/-Oracle%20DB-F80000?logo=oracle&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-1a1a1a?logo=firebase) |
+| **ERP** | ![NetSuite](https://img.shields.io/badge/-NetSuite%20(Oracle)-1a1a1a?logo=oracle&logoColor=F80000) |
+| **APIs & Security** | ![REST API](https://img.shields.io/badge/-REST%20API-005571?logo=fastapi&logoColor=white) ![JWT](https://img.shields.io/badge/-JWT-black?logo=jsonwebtokens) ![Postman](https://img.shields.io/badge/-Postman-1a1a1a?logo=postman) |
+| **Tools & DevOps** | ![Git](https://img.shields.io/badge/-Git-1a1a1a?logo=git) ![GitHub](https://img.shields.io/badge/-GitHub-1a1a1a?logo=github) ![Docker](https://img.shields.io/badge/-Docker-1a1a1a?logo=docker) ![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazon-aws&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-1a1a1a?logo=linux) ![PHPUnit](https://img.shields.io/badge/-PHPUnit-3C9CD7?logo=php&logoColor=white) |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📌 CuceiVerse
-*Unified Student & Campus Navigation Platform*
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> Full-stack distributed platform designed to centralize academic services and physical campus navigation through hardware-accelerated 2D mapping.
+### 🎫 [Help Desk IT](https://github.com/KevinShalom/HelpDesk-IT)
+*IT ticket management system*
+
+Full-stack app to manage IT support tickets with role-based access, automatic SLAs, priorities, technician assignment, history, comments and metrics.
+
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-1a1a1a?logo=docker)
+![PHPUnit](https://img.shields.io/badge/-PHPUnit-3C9CD7?logo=php&logoColor=white)
+
+- Dockerized with Nginx, PHP-FPM and PostgreSQL
+- REST APIs and functional tests with PHPUnit
+
+</td>
+<td width="50%" valign="top">
+
+### 📌 CuceiVerse
+*Unified student & campus navigation platform*
+
+Full-stack platform that centralizes academic services and campus navigation with an interactive 2D map.
 
 ![React](https://img.shields.io/badge/-React-1a1a1a?logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-1a1a1a?logo=typescript)
 ![NestJS](https://img.shields.io/badge/-NestJS-e0234e?logo=nestjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![PixiJS](https://img.shields.io/badge/-PixiJS-e91e63?logo=pixijs&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-1a1a1a?logo=docker)
-![Python](https://img.shields.io/badge/-Python-1a1a1a?logo=python)
 
-**Key Highlights:**
-- **2D Dynamic Map:** Hardware-accelerated rendering powered by PixiJS and WebGL.
-- **Pathfinding Engine:** Custom routing system using the A* algorithm for campus buildings.
-- **Legacy Integration:** Secure authentication proxy with JWT for external academic systems.
-- **Automated Data Extraction:** Python web scraping engine for automated schedule ingestion.
-- **Gamified Microservices:** Avatar generator microservice containerized with Docker.
+- 2D map with PixiJS (WebGL) and A* pathfinding
+- JWT auth and integration with legacy systems
+- Python web scraping and Docker deployment
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🏭 MiniERP *(in progress)*
+*Inventory, sales and purchasing system for small businesses*
+
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white)
+![Livewire](https://img.shields.io/badge/-Livewire-4E56A6?logo=livewire&logoColor=white)
+![Tailwind](https://img.shields.io/badge/-Tailwind-1a1a1a?logo=tailwind-css)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU-USUARIO-GITHUB&show_icons=true&theme=dark&count_private=true&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU-USUARIO-GITHUB&layout=compact&theme=dark&hide_border=true" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=KevinShalom&show_icons=true&theme=github_dark&count_private=true&hide_border=true&title_color=f05033&icon_color=f05033" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KevinShalom&layout=compact&theme=github_dark&hide_border=true&title_color=f05033" alt="Top Languages" height="165" />
 </div>
 
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=KevinShalom&theme=github-dark-blue&hide_border=true&ring=f05033&fire=f05033&currStreakLabel=f05033" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Let's connect!
+I'm open to **full-stack / web developer** and **ERP** roles. Feel free to reach out.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f05033,50:161b22,100:0d1117&height=120&section=footer" width="100%"/>
+
+</div>
