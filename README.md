@@ -24,7 +24,7 @@ I'm a **Full-Stack Developer** and Informatics Engineer (CUCEI, 2026) who enjoys
 
 - 💼 **Recently:** Built and maintained modules for an enterprise CRM as a freelancer — KPI dashboards, a task-tracking system, Google Meet integration and biometric (fingerprint) verification.
 - 🏢 **ERP background:** Administration, configuration and scripting of **NetSuite (Oracle)**, plus technical support for non-technical users.
-- 🌱 **Currently building:** **MiniERP**, an inventory and sales system with Laravel + Livewire.
+- 🏭 **Latest project:** **[MiniERP](https://github.com/KevinShalom/MiniERP)**, a lightweight ERP for Mexican SMBs with multi-warehouse inventory, POS, accounts receivable/payable and CFDI 4.0 (Laravel 12 + Livewire).
 - 💬 **Ask me about:** Laravel, NestJS, React, REST APIs, Docker and ERP workflows.
 - 🌎 **Languages:** Spanish (native) · English (B2)
 
@@ -40,11 +40,33 @@ I'm a **Full-Stack Developer** and Informatics Engineer (CUCEI, 2026) who enjoys
 | **Databases** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-1a1a1a?logo=mysql) ![Oracle](https://img.shields.io/badge/-Oracle%20DB-F80000?logo=oracle&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-1a1a1a?logo=firebase) |
 | **ERP** | ![NetSuite](https://img.shields.io/badge/-NetSuite%20(Oracle)-1a1a1a?logo=oracle&logoColor=F80000) |
 | **APIs & Security** | ![REST API](https://img.shields.io/badge/-REST%20API-005571?logo=fastapi&logoColor=white) ![JWT](https://img.shields.io/badge/-JWT-black?logo=jsonwebtokens) ![Postman](https://img.shields.io/badge/-Postman-1a1a1a?logo=postman) |
-| **Tools & DevOps** | ![Git](https://img.shields.io/badge/-Git-1a1a1a?logo=git) ![GitHub](https://img.shields.io/badge/-GitHub-1a1a1a?logo=github) ![Docker](https://img.shields.io/badge/-Docker-1a1a1a?logo=docker) ![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazon-aws&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-1a1a1a?logo=linux) ![PHPUnit](https://img.shields.io/badge/-PHPUnit-3C9CD7?logo=php&logoColor=white) |
+| **Tools & DevOps** | ![Git](https://img.shields.io/badge/-Git-1a1a1a?logo=git) ![GitHub](https://img.shields.io/badge/-GitHub-1a1a1a?logo=github) ![Docker](https://img.shields.io/badge/-Docker-1a1a1a?logo=docker) ![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazon-aws&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-1a1a1a?logo=linux) ![PHPUnit](https://img.shields.io/badge/-PHPUnit-3C9CD7?logo=php&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white) |
 
 ---
 
 ## 🚀 Featured Projects
+
+### 🏭 [MiniERP](https://github.com/KevinShalom/MiniERP)
+*Lightweight ERP for Mexican small and medium businesses*
+
+<a href="https://github.com/KevinShalom/MiniERP"><img src="https://raw.githubusercontent.com/KevinShalom/MiniERP/main/docs/screenshots/demo-venta.gif" alt="MiniERP demo" width="100%"></a>
+
+![Laravel](https://img.shields.io/badge/-Laravel%2012-FF2D20?logo=laravel&logoColor=white)
+![Livewire](https://img.shields.io/badge/-Livewire-FB70A9?logo=livewire&logoColor=white)
+![Tailwind](https://img.shields.io/badge/-Tailwind-1a1a1a?logo=tailwind-css)
+![MySQL](https://img.shields.io/badge/-MySQL-1a1a1a?logo=mysql)
+![Docker](https://img.shields.io/badge/-Docker-1a1a1a?logo=docker)
+![Tests](https://img.shields.io/badge/-160%20tests%20passing-2ea44f?logo=github)
+![Larastan](https://img.shields.io/badge/-Larastan%20level%205-8A2BE2)
+
+- 📦 **Multi-warehouse inventory** with kardex, weighted average cost and stock transfers
+- 🛒 **Sales, purchasing and POS** with 80 mm tickets and cash register closing
+- 💰 **Accounts receivable and payable** with aging reports
+- 🧾 **CFDI 4.0** invoices, credit notes and payment complements validated against SAT schemas
+- 🔐 **Hierarchical roles and permissions**, audit log and REST API with Sanctum
+- ✅ CI with GitHub Actions, Excel reports and PDF documents
+
+---
 
 <table>
 <tr>
@@ -80,18 +102,6 @@ Full-stack platform that centralizes academic services and campus navigation wit
 - 2D map with PixiJS (WebGL) and A* pathfinding
 - JWT auth and integration with legacy systems
 - Python web scraping and Docker deployment
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🏭 MiniERP *(in progress)*
-*Inventory, sales and purchasing system for small businesses*
-
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white)
-![Livewire](https://img.shields.io/badge/-Livewire-4E56A6?logo=livewire&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-1a1a1a?logo=tailwind-css)
 
 </td>
 </tr>
